@@ -1,5 +1,11 @@
 # Install
 
+## Linux x64
+```bash
+sudo curl -sL https://github.com/tzneal/supplant/releases/latest/download/supplant_linux_x86_64 -o /usr/local/bin/supplant
+sudo chmod a+x /usr/local/bin/supplant
+```
+
 # Quickstart
 
 ```
